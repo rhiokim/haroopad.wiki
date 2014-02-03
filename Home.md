@@ -1,1 +1,1 @@
-[[Themes Registry]]
+* [[Themes Registry]]
