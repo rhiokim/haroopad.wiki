@@ -1,0 +1,1 @@
+* [[Themes Registry]] - list of available themes
