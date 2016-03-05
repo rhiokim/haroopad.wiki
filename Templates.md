@@ -15,3 +15,4 @@ List of available document templates.
 - [rhiokim/9309581](https://gist.github.com/rhiokim/9309581) - sample presentation
 
 ## Etc
+- [rhiokim/9309581](https://gist.github.com/rhiokim/9309581) - sample etc
