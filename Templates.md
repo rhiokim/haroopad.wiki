@@ -1,7 +1,7 @@
 List of available document templates.
 
 ## Basic
-- [rhiokim/9309581](https://gist.github.com/rhiokim/9309581) - sample
+- [rhiokim/9309582](https://gist.github.com/rhiokim/9309582) - sample
 - [rhiokim/9309581](https://gist.github.com/rhiokim/9309581) - project readme.md
 - [rhiokim/9309581](https://gist.github.com/rhiokim/9309581) - project2 readme.md
 
