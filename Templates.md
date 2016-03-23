@@ -15,5 +15,7 @@ List of available document templates.
 ## Presentation
 - [rhiokim/9309581](https://gist.github.com/rhiokim/9309581) - sample presentation
 
+## Developer
+- [Documenting your REST API](https://gist.githubusercontent.com/iros/3426278/raw/c847a911bfe1ffcd7a2d659bf972e10ef8badb25/API.md)
 ## Etc
 - [rhiokim/9309581](https://gist.github.com/rhiokim/9309581) - sample etc
