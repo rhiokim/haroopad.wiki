@@ -14,4 +14,5 @@ List of available document templates.
 - [jxson/1784669](https://gist.githubusercontent.com/jxson/1784669/raw/de4e1b30f4d08cb759dac19619d3d5ba1f35bc96/README.md) - README.md template
 
 ## Etc
-- [rhiokim/9309581](https://gist.github.com/rhiokim/9309581) - sample etc
+- [rhiokim/5c9982953b29e20c4205](https://gist.githubusercontent.com/rhiokim/5c9982953b29e20c4205/raw/86c2c968055e2c2632629a0d64734f4ccb8e6019/resume.md) - sample resume
+- [rhiokim/5c9982953b29e20c4205](https://gist.githubusercontent.com/rhiokim/5c9982953b29e20c4205/raw/86c2c968055e2c2632629a0d64734f4ccb8e6019/resume2.md) - sample resume2
